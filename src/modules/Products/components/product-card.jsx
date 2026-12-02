@@ -1,7 +1,5 @@
 import {ShoppingCart} from 'lucide-react'
 
-// `actions` — слот для дополнительных действий (например, кнопка "в избранное").
-// Модуль Products ничего не знает о Favorites: страница сама решает, что сюда передать.
 export function ProductCard({ product, actions }) {
     return (
         <div className="w-64 bg-white rounded-lg shadow-md p-4">
